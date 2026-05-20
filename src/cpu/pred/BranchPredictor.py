@@ -1166,3 +1166,23 @@ class GshareBP(BranchPredictor):
 
     global_predictor_size = Param.Unsigned(512, "Size of global predictor")
     global_counter_bits = Param.Unsigned(2, "Bits per counter")
+
+
+class HybridPerceptronBP(ConditionalPredictor):
+    type = "HybridPerceptronBP"
+    cxx_class = "gem5::branch_prediction::HybridPerceptronBP"
+    cxx_header = "cpu/pred/hybrid_perceptron.hh"
+
+    globalPerceptronTableSize = Param.Unsigned(
+        1024, "Number of global perceptrons"
+    )
+    globalHistoryLength = Param.Unsigned(8, "Global history length")
+    localHistoryTableSize = Param.Unsigned(
+        1024, "Number of local history entries"
+    )
+    localPerceptronTableSize = Param.Unsigned(
+        1024, "Number of local perceptrons"
+    )
+    localHistoryLength = Param.Unsigned(8, "Local history length")
+    weightBits = Param.Unsigned(8, "Bits per perceptron weight")
+    trainThreshold = Param.Int(16, "Training threshold")
