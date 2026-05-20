@@ -38,3 +38,8 @@ configs/dram/lowp_sweep.cfg
 .vscode
 typings
 .DS_Store
+*.txt
+out/
+src/515/benchmarks/bin/
+src/515/branch_benchmark
+src/515/branch_benchmark.c
