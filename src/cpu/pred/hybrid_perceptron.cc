@@ -374,4 +374,4 @@ HybridPerceptronBP::updateLocalHistory(unsigned localHistoryIndex, bool taken)
 }
 
 }
-}]
+}

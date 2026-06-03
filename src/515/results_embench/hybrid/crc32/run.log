@@ -1,0 +1,2 @@
+Command: /home/dev/CPE515/cpe515-gem5-branch-predictor/build/X86/gem5.opt -re -d /home/dev/CPE515/cpe515-gem5-branch-predictor/src/515/results_embench/hybrid/crc32 /home/dev/CPE515/cpe515-gem5-branch-predictor/src/515/benchmark_test_working.py --test se --predictor hybrid --binary /home/dev/CPE515/disk-images/embench-iot/bd/src/crc32/crc32 --num-cores 1
+Start: 2026-06-03 00:49:41
